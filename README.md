@@ -14,6 +14,18 @@ URLs), so a model can quote records but never synthesise an audit answer.
 No build step, no dependencies — Node 18+ is enough:
 
 ```sh
+npm i -g tscrub-mcp
+```
+
+Or run it without installing:
+
+```sh
+npx tscrub-mcp
+```
+
+Or from source:
+
+```sh
 git clone https://github.com/tadvaas/tscrub-mcp
 ```
 
@@ -51,21 +63,19 @@ Full endpoint documentation: <https://tscrub.com/api-docs> and
 ## Running it
 
 ```sh
-cd tscrub-mcp
-TSCRUB_API_TOKEN=… node src/index.mjs
+TSCRUB_API_TOKEN=… tscrub-mcp
 ```
 
 ### Adding it to Copilot / Claude / ChatGPT
 
-Add an `mcpServers` entry pointing at this script (replace the token and the
-path):
+Add an `mcpServers` entry (replace the token):
 
 ```json
 {
   "mcpServers": {
     "tscrub": {
-      "command": "node",
-      "args": ["/absolute/path/to/tscrub-mcp/src/index.mjs"],
+      "command": "npx",
+      "args": ["-y", "tscrub-mcp"],
       "env": {
         "TSCRUB_API_TOKEN": "<your-read-only-token>"
       }
