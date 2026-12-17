@@ -1,6 +1,6 @@
 {
   "name": "tscrub-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read-only MCP server for querying tScrub erasure and audit history from Copilot, Claude and ChatGPT.",
   "type": "module",
   "bin": {
