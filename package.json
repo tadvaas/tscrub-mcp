@@ -1,0 +1,30 @@
+{
+  "name": "tscrub-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for querying tScrub erasure and audit history from Copilot, Claude and ChatGPT.",
+  "type": "module",
+  "bin": {
+    "tscrub-mcp": "src/index.mjs"
+  },
+  "main": "src/index.mjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tadvaas/tscrub-mcp.git"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "erasure",
+    "itad",
+    "audit"
+  ]
+}
